@@ -6,4 +6,6 @@
 - Define your role clearly first, don't just talk about what you did. For example, "helping patients post bariatric surgery blah blah, so just something simple so that read can understand the role a little bit. 
 - List the following as a standalone category: Shadowing, Clinic Experience, Activity, Hobby, etc.
 - In personal statement, avoid to user other's disability as your inspiration.  
-- In the end of personal statement, try to say something like "hope your patient remember you when you retire".  
+- In the end of personal statement, try to say something like "hope your patients remember you when you retire".  
+- most students provide a seed and got to the conclusion and want to be a doctor, then stop there, you should continue with what you want to accomplish as a doctor. Medical schools want to ask the question, Okay, I will give you the degree, I'm going to give you the paper that says you have the education and skills you need to take care of the patients, how are you going to go out and being a good representation of the degree thats has our school name on it.  
+- From one student who got an offer: "my entire app was oriented around service. I had lots of volunteer hours, research, and shadowing, but it was all in the name of service.".    
