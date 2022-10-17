@@ -1,0 +1,1 @@
+- Medical Coordinator experience is not really medical clinical experience. Instead, use the term like Medical Assistant.  
