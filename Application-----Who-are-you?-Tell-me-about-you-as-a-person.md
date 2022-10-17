@@ -13,4 +13,4 @@
 - ***Mistake***: Talk on research or publication don't need to be technical and make people think you know what general people don't.  
 - ***Mistake***: try to sell that I have the skills to be a doctor.  
 - Tell the story and help me understand who you are, don't just described what you did.   
-- Don't use stats to select the schools to apply for.  
+- Don't use stats for creating school list.  
