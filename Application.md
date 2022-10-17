@@ -6,3 +6,4 @@
 - Define your role clearly first, don't just talk about what you did. For example, "helping patients post bariatric surgery blah blah, so just something simple so that read can understand the role a little bit. 
 - List the following as a standalone category: Shadowing, Clinic Experience, Activity, Hobby, etc.
 - In personal statement, avoid to user other's disability as your inspiration.  
+- In the end of personal statement, try to say something like "hope your patient remember you when you retire".  
