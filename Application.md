@@ -5,3 +5,4 @@
 - ***"Most meaningful": are not meaningful to you as a future physician, not most meaningful to you in term of skills you learned, but most truly meaningful to you as a human being, 
 - Define your role clearly first, don't just talk about what you did. For example, "helping patients post bariatric surgery blah blah, so just something simple so that read can understand the role a little bit. 
 - List the following as a standalone category: Shadowing, Clinic Experience, Activity, Hobby, etc.
+- In personal statement, avoid to user other's disability as your inspiration.  
