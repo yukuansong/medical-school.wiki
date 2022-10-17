@@ -9,3 +9,5 @@
 - In the end of personal statement, try to say something like "hope your patients remember you when you retire".  
 - most students provide a seed and got to the conclusion and want to be a doctor, then stop there, you should continue with what you want to accomplish as a doctor. Medical schools want to ask the question, Okay, I will give you the degree, I'm going to give you the paper that says you have the education and skills you need to take care of the patients, how are you going to go out and being a good representation of the degree thats has our school name on it.  
 - From one student who got an offer: "my entire app was oriented around service. I had lots of volunteer hours, research, and shadowing, but it was all in the name of service.".    
+- ***Mistake***: 50 hours activity over the course of 2 years, looks like a fluff entry.   
+- ***Mistake**: Talk on research or publication don't need to be technical and make people think you know what general people don't.  
