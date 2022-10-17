@@ -15,3 +15,4 @@
 - Tell the story and help me understand who you are, don't just described what you did.   
 - Don't use stats for creating school list.  ***if it is super out-of-state friendly***
 - Talk about the story that you screw up for the research, or other activities. 
+- ***what is the difference between Shadowing and Scribing? ***.  
