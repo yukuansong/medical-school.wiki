@@ -1,3 +1,3 @@
-- Medical Coordinator experience is not really medical clinical experience. Instead, use the term like Medical Assistant and tell the clinical interaction.  
+- Medical Coordinator experience is not really medical clinical experience. Instead, use the term like Medical Assistant and tell the clinical interaction.  ***Take-away: avoid saying admin experience***.  
 - Don't be narcissistic, it likes I alone can deliver the high quality care where there aren't Physician or PA or other people there doing the work.  
 - Avoid the learning statements ("showed me", "learned that ", "demonstrated", "taught me", etc), the goal of the application is not to show me everything you have learned, It's show me ***who you are***. I would love to see ***why these experiences are so fulfilling for you that you mark it as the most meaningful***.  
