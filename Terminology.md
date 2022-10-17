@@ -3,3 +3,4 @@
 - Don't be narcissistic, it likes I alone can deliver the high quality care where there aren't Physician or PA or other people there doing the work.  
 - Avoid the learning statements ("showed me", "learned that ", "demonstrated", "taught me", etc), the goal of the application is not to show me everything you have learned, It's show me ***who you are***. I would love to see ***why these experiences are so fulfilling for you that you mark it as the most meaningful***.  For example, "this improved my communication" isn't the goal of the most meaningful to you.  
 - ***"Most meaningful": are not meaningful to you as a future physician, not most meaningful to you in term of skills you learned, but most truly meaningful to you as a human being, 
+- Define your role clearly first, don't just talk about what you did. For example, "helping patients post bariatric surgery blah blah, so just something simple so that read can understand the role a little bit. 
