@@ -1,1 +1,2 @@
 - Medical Coordinator experience is not really medical clinical experience. Instead, use the term like Medical Assistant and tell the clinical interaction.  
+- Don't be narcissistic, it likes I alone can deliver the high quality care where there aren't Physician or PA or other people there doing the work.  
