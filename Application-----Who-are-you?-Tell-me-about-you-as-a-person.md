@@ -12,3 +12,4 @@
 - ***Mistake***: 50 hours activity over the course of 2 years, looks like a fluff entry.   
 - ***Mistake***: Talk on research or publication don't need to be technical and make people think you know what general people don't.  
 - ***Mistake***: try to sell that I have the skills to be a doctor.  
+- Tell the story and help me understand who you are, don't just described what you did.   
