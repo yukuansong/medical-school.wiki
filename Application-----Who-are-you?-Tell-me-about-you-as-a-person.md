@@ -15,4 +15,5 @@
 - Tell the story and help me understand who you are, don't just described what you did.   
 - Don't use stats for creating school list.  ***if it is super out-of-state friendly***
 - Talk about the story that you screwed up for the research, or other activities. 
+- In the activity section, highlight what is the most meaningful to you as a human being.  
 
