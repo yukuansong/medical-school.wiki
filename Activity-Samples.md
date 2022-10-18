@@ -9,4 +9,10 @@ My first semester of tutoring I was paired with "Charlie," a 45-year-old physics
 ### Here is how many students would write about the activity:
 Tutored students in chemistry. Created lesson plans for students and checked in on their progress. Listening to their specific situations, I was able to craft lessons to the needs of each student. Met with students weekly to answer all of their questions. Helped students prepare for tests.
 
+## Here's an example of hobby description.
+I was fourteen when I discovered tap dancing was one of my passions. Although I joined our local dance center because of my initial interest in hip-hop, tap dancing quickly captivated me. After seeing a tap show I registered for classes, and was soon infatuated with this dance style. I found myself practicing anywhere and everywhere I could. With persistence, I quickly mastered the basics, and I became one of the youngest to join the local center's advanced tap ensemble. Because dancing was perceived as a women's activity, I had to fight against the prejudice of may male friends and family members since a young age. Dancing has taught me to be confident determined and true to myself. 
+***the last sentence is a bit of sale pitchy***
+
+## Bad example of research activity - try to sell yourself with your skills, learning, blah blah
+I performed research for a summer internship at the Neuroradiology Laboratory of Dr Smith. I worked both on the clinical and animal research side focusing on the study of cerebral saccular aneurysms. My responsibilities included chart review looking at the accuracy of ICD9 codes, which helped advance my skills in the research software. I had the opportunity to see both the clinical application of using microcoils to treat aneurysms and be a part of the lab anial research to better understand the mechanisms of aneurysm growth and healing. I was required to learn a large diverse set of skills in a short amount of time, which strengthened my time management skills. (673)
 
