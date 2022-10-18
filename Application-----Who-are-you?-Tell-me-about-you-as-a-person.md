@@ -15,5 +15,5 @@
 - Tell the story and help me understand who you are, don't just described what you did.   
 - Don't use stats for creating school list.  ***if it is super out-of-state friendly***
 - Talk about the story that you screwed up for the research, or other activities. 
-- In the activity section, highlight what is the most meaningful to you as a human being.  
+- In the activity section, highlight what is the most meaningful to you as a human being.  You could have the most meaningful activity in hobby, you could have the most meaningful activity in athlete, you could have a most meaningful activity being a supervisor in Target. Right most meaningful activity don't need to have the theme of medicine, they have to have the theme of leadership, team playing skills. 
 
