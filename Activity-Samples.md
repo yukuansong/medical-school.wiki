@@ -18,3 +18,7 @@ I performed research for a summer internship at the Neuroradiology Laboratory of
 
 ## A better example about research assistant:
 I worked with my mentor to develop articles and workshops on trauma and resilience for hundreds of journalists, humanitarian workers, and healthcare providers. At a training for human rights workers, I spoke with an aide worker recently returned from South Sudan, who described the depression and hopelessness he experienced upon returning home. We spoke about how chronic exposure to trauma influenced the sustainability of his work. Throughout the training, we worked to normalize his traumatic stress responses, and educate him about protective measures and resources available to frontline workers. It is my hope that these lessons will inform my work as a future physician advocate. 
+
+
+## A good example about the clinical experience
+I've worked with children with a variety of physical impairments, from cerebral palsy to torticollis. I first met "Sara," a child with CP, for a pool rehabilitative session after a recent surgery. We laughed together as I lowered her into the water, sharing in the joy of her body's buoyancy. I offered her encouragement for the next hour as she fought rigidity in her legs. While volunteering has been a wonderful experience, I want to e able to provide the type of medical care that would help this child achieve the greatest mobility possible for her. As a volunteer with pediatric patients, I am struck by the intensity of emotions I feel when they struggle, and when they succeed.
