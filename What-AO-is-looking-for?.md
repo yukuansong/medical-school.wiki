@@ -18,3 +18,10 @@ Selection of students is based on careful appraisal of each applicant's academic
 - Character
 - Motivation for a career in medicine
 
+## Washington University in Saint Louis School of Medicine
+A good doctor must be compassionate and understanding, as well as a good scientist. To this end, the School of Medicine selects students who, in addition to possessing keen minds, demonstrate sensitivity and a commitment to serve others. Hence, students are selected on the basis of character, attitude, interest, intellectual ability, motivation, maturity, and achievement as indicated by superior academic and extracurricular accomplishments.
+- Compassionate and understanding
+- A good scientist
+- to possess ken minds
+- demonstrate sensitivity
+- commitment to serve others.
