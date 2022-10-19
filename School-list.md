@@ -8,3 +8,7 @@ Saint Louis University School of Medicine holistically evaluates all applicants 
 A good doctor must be compassionate and understanding, as well as a good scientist. To this end, the School of Medicine selects students who, in addition to possessing keen minds, demonstrate sensitivity and a commitment to serve others. Hence, students are selected on the basis of character, attitude, interest, intellectual ability, motivation, maturity, and achievement as indicated by superior academic and extracurricular accomplishments. 
 - Median 521, 3.93
 - 2 % acceptance rate.
+
+## University of Arizona College of Medicine - Phoenix
+- Median 516, 3.86
+- 55, 5685, 1%
