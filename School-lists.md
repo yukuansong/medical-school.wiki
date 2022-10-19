@@ -1,0 +1,10 @@
+## Saint Louis University School of Medicine
+Saint Louis University School of Medicine holistically evaluates all applicants who have satisfied our minimum requirements with our mission and diversity in mind. The Committee considers an applicant's path to medicine by reviewing their personal statement, science coursework, GPA progressions and MCAT scores in addition to evaluating demonstrated service, clinical and research activities. The Committee uses a rolling admissions process.
+- ***There is no difference in consideration for resident and non-resident applicants***
+- 2.2% acceptance rate
+- Median 515, GPA 3.9
+
+## Washington University in Saint Louis School of Medicine
+A good doctor must be compassionate and understanding, as well as a good scientist. To this end, the School of Medicine selects students who, in addition to possessing keen minds, demonstrate sensitivity and a commitment to serve others. Hence, students are selected on the basis of character, attitude, interest, intellectual ability, motivation, maturity, and achievement as indicated by superior academic and extracurricular accomplishments. 
+- Median 521, 3.93
+- 2 % acceptance rate.
