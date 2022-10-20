@@ -24,3 +24,8 @@ A good doctor must be compassionate and understanding, as well as a good scienti
 ## Robert Larner, M.D., College of Medicine at the University of Vermont
 - Median 513, 3.76
 - 94, 8680
+
+## Eastern Virginia Medical School
+- Median, 513, 3.72
+- 74, 7630
+
