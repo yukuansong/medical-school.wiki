@@ -1,6 +1,6 @@
-# In-Range: MCAT+-2, GPA+-0.1
-# Reach: MCAT < 2, GPA < 0.1
-# Safety: MCAT > 2, GPA > 0.1
+# 5 in Reach: MCAT < 2, GPA < 0.1
+# 5-10 in In-Range: MCAT+-2, GPA+-0.1
+# 5 in Safety: MCAT > 2, GPA > 0.1
 
 
 ## Saint Louis University School of Medicine
