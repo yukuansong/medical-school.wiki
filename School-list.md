@@ -12,3 +12,7 @@ A good doctor must be compassionate and understanding, as well as a good scienti
 ## University of Arizona College of Medicine - Phoenix
 - Median 516, 3.86
 - 55, 5685, 1%
+
+## The University of Texas Health Science Center at San Antonio Joe R. and Teresa Lozano Long School of Medicine
+- Median 519, 3.92
+- 31, 1474, 
