@@ -16,3 +16,7 @@ A good doctor must be compassionate and understanding, as well as a good scienti
 ## The University of Texas Health Science Center at San Antonio Joe R. and Teresa Lozano Long School of Medicine
 - Median 519, 3.92
 - 31, 1474, 
+
+## Spencer Fox Eccles School of Medicine at the University of Utah
+- Median 514, 3.87
+- 38, 2847
