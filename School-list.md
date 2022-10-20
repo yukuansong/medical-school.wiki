@@ -20,3 +20,7 @@ A good doctor must be compassionate and understanding, as well as a good scienti
 ## Spencer Fox Eccles School of Medicine at the University of Utah
 - Median 514, 3.87
 - 38, 2847
+
+## Robert Larner, M.D., College of Medicine at the University of Vermont
+- Median 513, 3.76
+- 94, 8680
