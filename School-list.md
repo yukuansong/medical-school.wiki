@@ -1,3 +1,8 @@
+# In-Range: MCAT+-2, GPA+-0.1
+# Reach: MCAT < 2, GPA < 0.1
+# Safety: MCAT > 2, GPA > 0.1
+
+
 ## Saint Louis University School of Medicine
 Saint Louis University School of Medicine holistically evaluates all applicants who have satisfied our minimum requirements with our mission and diversity in mind. The Committee considers an applicant's path to medicine by reviewing their personal statement, science coursework, GPA progressions and MCAT scores in addition to evaluating demonstrated service, clinical and research activities. The Committee uses a rolling admissions process.
 - ***There is no difference in consideration for resident and non-resident applicants***
