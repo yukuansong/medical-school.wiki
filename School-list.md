@@ -34,3 +34,6 @@ A good doctor must be compassionate and understanding, as well as a good scienti
 - Median 520, 3.94
 - 84, 5216
 
+## West Virginia University School of Medicine
+- Median, 511, 383
+- 47, 4414
