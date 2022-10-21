@@ -1,0 +1,3 @@
+- unnecessary words (like adverbs and adjectives) (talk quietly = whisper) 
+- long sentences that can be shortened
+- passive voice use
