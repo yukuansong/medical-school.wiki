@@ -46,3 +46,7 @@ A good doctor must be compassionate and understanding, as well as a good scienti
 ## Wake Forest University School of Medicine
 - Median 512, 3.75,
 - 102, 9858
+
+## Tulane University School of Medicine
+- Median 510, 3.65
+- 150, 15775
