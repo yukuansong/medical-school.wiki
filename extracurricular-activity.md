@@ -17,3 +17,6 @@ Definition of the leadership: a position of responsibilities of others, with pur
 
 ## More resource can be found [HERE](https://www.shemmassianconsulting.com/blog/how-to-choose-extracurricular-activities-medical-school)
 ## Here is the Youtube [video](https://www.youtube.com/watch?v=Xd4qFmw6V4E)
+
+
+## do I need to attend the Public Health Conference?
