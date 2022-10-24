@@ -1,0 +1,5 @@
+
+## Tell us about any specific reason(s) (personal, educational, etc.) why you see yourself here at the Wake Forest School of Medicine. (150 words, wake Forest).  
+
+"One of my earliest memories is visiting my grandmother before she died due to diabetes-related complications. This experience sparked my desire to understand and treat this disease. In college, I worked as a research assistant studying the pathophysiology and treatment of type 2 diabetes. Assisting with clinical trials and the mentorship of my PI further motivated me to specialize in endocrinology. Volunteering at a community clinic, I taught diabetes management techniques to newly diagnosed patients whose concerns and misconceptions gave me a unique perspective on the disease. I look forward to expanding my knowledge by studying endocrinology and metabolism at Wake Forest, where I hope to contribute to the ACCORD clinical trials. In my fourth year, I plan to participate in the endocrinology clerkship before applying to the endocrine residency program. Wake Forest's unique research and clinical opportunities in this field will support my goals of becoming an endocrinologist."
+
