@@ -34,4 +34,38 @@ I’ve learned a lot through this experience about the roles and duties of prima
 " 
 My goal is to become an OB/GYN. Majoring in Women’s and Gender Studies in college, I have long been aware that women in the U.S. face far worse health outcomes than women in other high-income countries. Specifically, I’m interested in working to decrease the maternal mortality rate among American women, which is the highest among wealthy nations. Other experiences that have led me down this path include shadowing an OB/GYN during my junior year, volunteering in a clinic at a women’s prison, and my current job as a services coordinator at a women’s shelter in San Francisco. A UCLA education will help me towards this goal, especially with resources like the Women’s Reproductive Health Research Program."     
 
+##  This should be a true autobiographical statement. Topics to be included are family, childhood, primary and secondary school years, undergraduate years, and, if applicable, what you’ve done since completing your bachelor’s degree. You should also discuss the motivational factors which led you to a career in medicine including any disadvantages or obstacles which might put your accomplishments into context. A repeat of your AMCAS statement will not be acceptable.    
+I was born in Naperville, Illinois. My parents moved there a decade before the town was declared “the best city to raise a family in” by Home and Garden magazine. With two highly educated parents in the Chicago suburbs in the late ‘90s, I was set up to live out the now stereotypical Indian American model minority life. But when I was 11 months old, my dad faxed in an application to a relatively obscure international organization. He got the job, and our family moved across the Atlantic to our new home in Vienna, Austria.
+
+Now, you might think this would be rosy, but my family moved to Vienna at a time when brown-skinned people were a rarity and our neighbors were of the generation that participated in the Holocaust.
+
+So we stayed inside our warm bubble of school and home. I didn’t always fit in, but I did feel at home in my studies, and class was often the only time I was treated with respect by classmates. A still-poignant memory: in kindergarten, my class partnered with fifth graders, who became our “reading buddies.” I was paired with a ten-year-old learning English and charged with reading to her instead. As a high schooler, I got all As pretty easily. I had a penchant for history, but, much to my father’s chagrin, merely tolerated science.
+
+After school, I rushed home from the bus stop, eager to read or invent a new machine with my kid brother to make our Monopoly games more “efficient.” At dinner, all five family members shared stories of our days and on our various intellectual pursuits. My sister expounded on the social injustices of the American prison system while my dad vainly explained to uneducated ears how he was altering his field’s understanding of groundwater.
+
+I was obsessed with the concept of fairness. When playing card games as a kid, I insisted on restarting the game if I accidentally caught a glance of my opponent's hand. I created a musical theater summer camp in middle school and donated the proceeds to an arts program for homeless youth. I didn’t think poverty or racism were inevitable and I wanted to create a more equitable world. That’s why I found it supremely unfair when my little brother was diagnosed with a rare form of cancer and needed emergency surgery. Why him? Why us? What if we hadn’t detected it early enough?
+
+Luckily, the surgery went flawlessly. In the recovery room, a nurse noted how lucky we were that everything happened “here” and not during our vacation in India two weeks prior. Having listened to my sister at the dinner table all of those years, I quickly decoded her statement. My brother’s successful treatment was all but guaranteed with our health insurance in a private hospital in a first-world country.
+
+That my brother might not have recovered had my parents lived and worked elsewhere weighed on me. So heavy was this weight that it convinced me to go into medicine.
+
+When it came time to apply to college, I didn’t even consider school in the U.K. or elsewhere like some of my peers. I had been waiting 13 years to call the U.S. home again. I applied and was admitted to UC Berkeley, just 30 miles away from my grandparents in San Mateo.
+
+College was a whole new game for me socially. In Vienna, between the feeling of being an outsider to the transitory nature of my international school, I had never developed strong attachments. Don’t get me wrong; I had friends. But when I walked across the stage at graduation, I was eager and ready to move on.
+
+But now, living, eating, and studying with my classmates, I could no longer keep everyone at a distance. I found myself bonding and connecting on a level I had never known before. I was thriving off of the intimacy of friendship, but I didn’t know how to balance this new facet of my life with academics and extracurricular activities. I chose to stay up all night with my theater cast members instead of studying for my calculus midterm and hit the road for a weekend camping trip when I had a history paper due. My grades suffered tremendously. 
+
+I was unhappy with my lack of academic discipline and I knew that it was not sustainable, but I didn’t know how to fix it. So I buried the feelings and continued to prioritize relationships over all else. 
+
+My summer after freshman year I had nothing to do because, unlike my friends, I had failed to secure any type of internship or research position. The eight weeks at home were miserable. I was an ocean away from the friends who had become so dear to me, and I was filled with guilt for having wasted the privilege of being a student at a prestigious university. After four weeks of wallowing, I decided to make a change. It wasn’t easy. It involved a lot of self-reflection and owning up to my weaknesses. But I realized that if I didn’t set boundaries, then all of those dreams of increasing equity through medicine would stay out of reach.
+
+I flew back to campus that fall feeling clearheaded and I set my new plan into motion. Step one was to institute a rule that I had to say no to any social activity on Mondays, Wednesdays, and Thursdays. Step two was to drop out of the College Democrats and PhiDE. That still left me with my two biggest joys, theater and volunteering at a homeless shelter. The first semester was hard; I often felt like I was missing out and saying no all of the time was exhausting. Yet, I was excelling in classes and felt in control again.
+
+My GPA never fully recovered, but I don’t regret it. That time I invested led to what I think will be lifelong friendships. I have more empathy than I did five years ago, and I know that will make me a more compassionate physician. Further, I might never have discovered my medical niche. 
+
+See, after a year of my strict schedule, I found I actually had extra time on Mondays and Wednesdays. I decided to spend it on an elective course, “Information Technology and Society.” 
+
+It was in this class that I started thinking about how I could use technology to reach not just 100 patients but thousands. I started voraciously reading into the field of telemedicine and realized that I wanted to work on solutions to create more equitable health outcomes. I see my future career playing out along these same values that I cultivated when I was young: the desire to apply the study of science to real injustice.
+
+
 
