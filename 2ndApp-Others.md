@@ -18,7 +18,7 @@ After college, my wife and I bought an empty lot in Price Hill, the neighborhood
 
 At Stanford, I would contribute to and learn from the exciting research in nutrition intervention studies conducted by the Gardner Nutrition Research Group. It would also be wonderful to draw on the resources of the innovative food communities in the Bay Area. I believe Stanford Medicine embodies my attitudes about wellness—that health must be cultivated on the community level, before it can take root in individuals."         
 
-***Another Example***
+***Another Example***.  
 "
 Primary Care
 
