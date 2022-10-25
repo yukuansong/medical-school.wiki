@@ -67,5 +67,17 @@ See, after a year of my strict schedule, I found I actually had extra time on Mo
 
 It was in this class that I started thinking about how I could use technology to reach not just 100 patients but thousands. I started voraciously reading into the field of telemedicine and realized that I wanted to work on solutions to create more equitable health outcomes. I see my future career playing out along these same values that I cultivated when I was young: the desire to apply the study of science to real injustice.
 
+## Some medical school applicants are already focused on pursuing a particular career pathway in medicine. While many students will change from this pathway during medical school, knowing of your potential interests does help us to assign interviewers. Your choice below does not influence how the Admissions Committee selects students to interview. Please select from one of career pathways listed below. In addition to this selection, please provide a brief description of your future career goals. (400 characters)
+
+Before you describe your goals, you’ll choose from the following career pathway options:    
+- Academic Medicine (Working as a faculty member at a School of Medicine either as a clinician, a clinician-educator, or a clinician investigator. This could be in any field of medicine).  
+
+- Primary Care and/or work in underserved communities (Working as a general internist, a pediatrician, or a family medicine physician and/or spending the majority of your time working in a community currently underserved by the medical profession).  
+
+- Public Health, administrative leadership in medicine (Pursuing an MPH and/or working for a public health department or organization; working in health care policy; working as a hospital administrator).  
+
+- Specialist in private practice (Working in a private practice or managed care setting as a subspecialist. Examples include cardiologist, infectious disease specialist, obstetrician, orthopedic surgeon, general surgeon, anaesthesiologist, radiologist).   
+- Other/undecided
+I grew up in the San Joaquin Valley, a medically underserved region of California. I plan to go into family medicine so I can become a PCP, enabling me to serve the many residents of my hometown who don't have easy access to healthcare. In addition to opening a clinical practice, I aim to create community health programs that provide free preventative services to the region's agricultural workers.    
 
 
