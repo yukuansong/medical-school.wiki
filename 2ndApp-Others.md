@@ -30,3 +30,8 @@ I’ve learned a lot through this experience about the roles and duties of prima
 ## Describe in a short paragraph your educational and family background. (600 characters)
 "I grew up in San Jose as the youngest of three boys. My mom’s family emigrated to California from South Korea when she was a child, and my dad grew up in Texas and is of German ancestry. Both public school teachers, my parents instilled in my brothers and me a belief in the value of education and modeled for us community involvement as an integral part of life. Prior to matriculating at Columbia, I attended San Jose public schools from kindergarten through 12th grade, as well as Korean language school every Saturday. "    
 
+##  At the David Geffen School of Medicine at UCLA, students are provided with curriculum and experiences enabling them to become an "Outstanding Physician, AND...," dedicating themselves to important societal missions. What missions do you want to embrace? What have you done toward your missions? (800 characters)
+" 
+My goal is to become an OB/GYN. Majoring in Women’s and Gender Studies in college, I have long been aware that women in the U.S. face far worse health outcomes than women in other high-income countries. Specifically, I’m interested in working to decrease the maternal mortality rate among American women, which is the highest among wealthy nations. Other experiences that have led me down this path include shadowing an OB/GYN during my junior year, volunteering in a clinic at a women’s prison, and my current job as a services coordinator at a women’s shelter in San Francisco. A UCLA education will help me towards this goal, especially with resources like the Women’s Reproductive Health Research Program."     
+
+
