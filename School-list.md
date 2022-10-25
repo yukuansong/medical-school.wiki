@@ -51,3 +51,7 @@ A good doctor must be compassionate and understanding, as well as a good scienti
 - Median 510, 3.65
 - 150, 15775
 - Biology, Chemistry, Mathematics, Laboratory or field experiences, Behavioral and social sciences, Expository writing, Statistics, Psychology, Genetics, Physics, Sociology, Biochemistry
+
+## Standford Medicine School (top 10)
+- Median 518, 3.89
+- 51, 7146
