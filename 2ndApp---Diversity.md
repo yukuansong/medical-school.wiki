@@ -30,4 +30,9 @@ I also grew up with an understanding that this was the exception, rather than th
 
 I learned to simply normalize the experience of being there. I came to understand how much I don’t know about other people’s experiences, and I developed a default attitude of humility that I will always carry with me.
 
-I’m applying to Kaiser because I’m drawn to the school’s clear mission: to prepare students for specialties like pediatrics and family medicine. I’ll bring my respect for others’ experiences to California."      
+I’m applying to Kaiser because I’m drawn to the school’s clear mission: to prepare students for specialties like pediatrics and family medicine. I’ll bring my respect for others’ experiences to California."         
+
+##  Do you identify as being part of a group that has been marginalized (examples include, but are not limited to, LGBTQIA, disabilities, federally recognized tribe) in terms of access to education or healthcare? If you answered “Yes” to the above, answer the following prompt: Describe how this inequity has impacted you or your community and how educational disparity, health disparity and/or marginalization has impacted you and your community. (800 characters).  
+I grew up working in my family’s Vietnamese restaurant after school. As a child, I always turned to homework late, and my grades suffered as a result. No one in my family had attended college, and because I knew I didn’t have good grades or test scores, I didn’t bother applying to four-year colleges out of high school. Instead, I did two years at junior college before transferring to UC Davis at the urging of a professor. Once I could focus on schoolwork, I saw my potential. Sometimes I’m frustrated I didn’t get access to the opportunities my peers had. But I also value where I come from. I want to make a career in a city like LA, where I can bring medical access to diverse communities across financial and language barriers.     
+
+
