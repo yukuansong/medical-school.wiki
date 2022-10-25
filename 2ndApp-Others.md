@@ -27,3 +27,6 @@ For the last two years, I’ve worked as a medical translator for a walk-in clin
 I’ve learned a lot through this experience about the roles and duties of primary care physicians. I’m applying to Stanford Medicine because I want to be a primary care physician myself. I admire Stanford’s work with the Pacific Free Clinic in San Jose, and their other outreach efforts in Hispanic communities. I believe that with my knowledge, both as a Spanish speaker and a medical translator, I can help contribute to this ongoing outreach.
 "
 
+## Describe in a short paragraph your educational and family background. (600 characters)
+"I grew up in San Jose as the youngest of three boys. My mom’s family emigrated to California from South Korea when she was a child, and my dad grew up in Texas and is of German ancestry. Both public school teachers, my parents instilled in my brothers and me a belief in the value of education and modeled for us community involvement as an integral part of life. Prior to matriculating at Columbia, I attended San Jose public schools from kindergarten through 12th grade, as well as Korean language school every Saturday. "    
+
