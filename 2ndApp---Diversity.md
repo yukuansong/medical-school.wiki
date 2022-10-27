@@ -44,4 +44,9 @@ These attitudes are based in the Korean cultural norms of “sunlie matgida,” 
 
 Throughout my medical career, I hope to shed light on both the cultural practices that lead to disease and the cultural barriers that prevent Koreans from being proactive about their health. My community’s invisibility in healthcare motivates me to advocate for the health of my community by providing culturally sensitive care and ensuring that every Korean patient feels seen.
 
+### Yale School of Medicine values diversity in all its forms. How will your background and experiences contribute to this important focus of our institution and inform your future role as a physician? (500 words).   
+Fortunately, this is your standard “diversity prompt.” Take a look at our deep-dive into how to ace [diversity essays](https://www.shemmassianconsulting.com/blog/medical-school-secondary-essays#part-2-the-medical-school-diversity-essay), which includes an example essay you can use as a guide. 
 
+The goal with this prompt, as with all diversity prompts, is to show what makes you unique (culturally, intellectually, geographically, skill-based, etc.) and how your unique background and perspective will allow you to add (in a way only YOU can!) to the future of medicine. 
+
+Remember to connect your diversity answer back to Yale if you have any extra room, explaining how you’d bring your own unique personality, background, and experience to the Yale campus and to New Haven.    
