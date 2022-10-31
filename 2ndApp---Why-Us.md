@@ -1,3 +1,11 @@
+## Why have you chosen to apply to the Georgetown University School of Medicine and how do you think your education at Georgetown will prepare you to become a physician for the future? (3000 characters).   
+My goal of becoming a doctor is rooted not only in my love for science, but also in my desire to increase access to quality healthcare, particularly for underserved populations. Having been raised in a rural, working-class part of the United States, I’m deeply familiar with the lack of medical access that affects certain parts of this country. Growing up, seeing friends and family go without proper medical care influenced my decision to apply to medical school. Georgetown appeals to me over all other medical schools because of its strong commitments to social justice and community service combined with its standout curriculum and many opportunities to perform research. Inequality is only increasing, and I want to be prepared to face it with compassion and rigor. 
+
+In particular, I am interested in volunteering with the HOYA Clinic to provide free healthcare services to underserved communities in the Washington, D.C., area. Because one of my goals is to eventually return to my hometown and open a clinic there, not only am I excited simply to be able to help serve those in Georgetown’s local community, I am also keenly interested in learning how the Clinic works and in taking on a leadership role within its structure.
+
+ I also hope to get involved with some of Georgetown’s Health Policy Institutes’ research centers, such as the Center for Children and Families. Though my number one goal is of course to practice medicine, I am also interested in undertaking research that could help solve, on a policy level, some of the healthcare access problems that I witnessed growing up. I believe that physicians can play an important role in guiding the conversations that are so critical in our country right now regarding increasing medical care for all citizens, and I know that a Georgetown University School of Medicine education would be the very best preparation I could receive to undertake this work.
+
+
 
 ## Tell us about any specific reason(s) (personal, educational, etc.) why you see yourself here at the Wake Forest School of Medicine. (150 words, wake Forest).  
 
