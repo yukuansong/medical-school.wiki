@@ -1,3 +1,21 @@
+## Please list your hobbies and major non-academic interests. (150 words).   
+Rock climbing – I took up rope climbing and bouldering my sophomore year of college, starting out in my school fitness center, then later in the mountains and national parks around Denver.
+
+Hiking – Took up hiking as well while studying at CU-Denver.
+
+Baking – Began in high school with my mom and sisters.
+
+Tennis – Though I never played in high school, I played with friends in college and joined the tennis club.
+
+## Please list any leadership positions (clubs, organizations, paid work) you may have held. (100 words).  
+Treasurer of Student Wellness Ambassadors at the University of Mississippi
+
+Managing Editor at the Daily Mississippian
+
+News Editor at the Daily Mississippian
+
+Secretary of MEDLIFE Organization at the University of Mississippi.   
+
 ## Identify the one type of medical career listed below to which you may wish to devote the majority of your professional efforts: Primary Care, Other Specialty Care, Research/Teaching, Undecided. Briefly explain the reasons for your selections. (999 characters).  
 In the future, I hope to practice primary care medicine in a rural community. During my undergraduate years, I had the opportunity to volunteer in Athens, Georgia and it was empowering to connect those with fewer resources to high-quality primary care. I am drawn to the Morehouse School of Medicine because it offers students the chance to rotate at rural health settings in Columbus, Georgia. Importantly, however, I believe it is crucial to learn in a variety of environments, large metropolitan and rural areas alike, and thus I am simultaneously excited to rotate at the numerous clinical sites at Atlanta as a potential Morehouse student. 
 ## What percent of your professional time do you anticipate devoting to: 1. Administration 2. Teaching 3. Patient Care 4. Research? (999 characters).  
