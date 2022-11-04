@@ -5,6 +5,13 @@ Throughout my time in college, I’ve learned to explain myself, something I nev
 
 After achieving my MD, I plan to practice family medicine on the land where I grew up. But when I return, I’ll be a different person, someone who knows how to tell her own story, and how to learn from the stories of others.
 
+---
+When I was a freshman, I enrolled in a Women and Gender Studies seminar. I arrived in the room to find that I was the only man who’d signed up. And now, here I was, in the minority for the first time.
+
+The course was strange for me sometimes, because I had the sense that it wasn’t for me—which is probably what kept the other guys away. There were confessional poetry writing assignments designed around the premise that the class wouldn’t include cisgender men. Together, the teacher and I decided that I would interview some of the women in my family about their experiences and highlight them in a short film. It was an exercise in stepping back and in finding a way to acknowledge others’ experiences.
+
+As a straight white man, I may never again have to be in a space where it’s my duty to step aside for someone else. But I hope that what I learned growing up in my near-utopian community and what I learned I that seminar have stayed with me so that I know to make space for others whether it’s an assignment or not.
+
 ## Tulane University School of Medicine values the diversity of its patients, faculty, staff, and students. Do you identify with a particular group that you believe is underrepresented among medical professionals? These include groups oriented around, but not limited to: ethnicity, race, sexuality, religion, disability, and economic background. (60 words).  
 While many physicians are aware that underserved communities exist, they may not have a personal connection to those communities. As a member of a lower-income and rural precinct, I plan to use my experiences to maximize the medical education of myself and my peers by putting a name, face, and voice to this frequently overlooked patient population.
 ## Question 1: We seek to train physicians who can connect with diverse patient populations with whom they may not share a similar background. Tell us one experience that enhanced your ability to understand those unlike yourself and what you learned from it. (200 words, wake Forest)
