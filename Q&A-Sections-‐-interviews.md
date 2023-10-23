@@ -10,3 +10,6 @@
 
 - I still did pursue surgery in the form of ENT residency actually, and my grandfather who served in World War II, it turned out, had been a, a medic for an ENT surgeon in the war. And around the time that I was having to make decisions about matching, he died. And I learned all these things about him, basically at his wake the day before the ENT early match forms were due. So suffice to say, I spent a lot of time and stress thinking about, well, is this a sign? Should I be trying to match an ENT after all? And in the end I didn’t. And I withdrew and I went straight for the regular match for anesthesia and have been very happy that I did.
 
+## what is the biggest pitfall that students fall into in their application?
+- Formulaic writing for essays. Failing to understand prompts would be the second biggest sin.
+
