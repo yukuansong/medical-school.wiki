@@ -13,3 +13,5 @@
 ## what is the biggest pitfall that students fall into in their application?
 - Formulaic writing for essays. Failing to understand prompts would be the second biggest sin.
 
+## what stand out positively when reviewing the application?
+- Good performance in classes, followed by rising GPA trends. Great letters of recommendation also catch my eye, even more so than great essays.
