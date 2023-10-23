@@ -19,3 +19,6 @@
 ## what stands out to you in negative way when reviewing applications?
 - Carelessness. The worst mistake is using a different school’s name in place of ours. Additionally, failing to make a case as to why Medicine is the career for them.  
 
+
+## What types of outreach/volunteer work have the biggest impact on an application if any? 
+- This will be interviewer specific. I have high regard for those who work in hospice, with the mentally ill or disabled, or with the elderly. In short, very few people want to get up close and personal with our mortality, so those that do always get a cheer from me.
