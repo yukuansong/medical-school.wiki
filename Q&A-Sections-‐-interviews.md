@@ -39,3 +39,7 @@
 ## What is your school looking for in responses to secondary essays?
 - A good explanation of why Osteopathic Medicine (as we are a DO school)
 - A good explanation about “why us,” showing you’ve done your homework on us.
+
+
+## Do you have any final advice for students interested in pursuing medical school?
+- Know what you’re getting into.
