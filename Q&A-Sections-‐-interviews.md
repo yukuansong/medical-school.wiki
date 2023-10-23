@@ -35,3 +35,7 @@
 - Make sure to explain who you are
 - Make sure to explain “Why Medicine?”
 - Do NOT use the Personal Statement to write an essay on the state of medicine in the United States
+
+## What is your school looking for in responses to secondary essays?
+- A good explanation of why Osteopathic Medicine (as we are a DO school)
+- A good explanation about “why us,” showing you’ve done your homework on us.
