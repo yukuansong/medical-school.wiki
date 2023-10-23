@@ -22,3 +22,10 @@
 
 ## What types of outreach/volunteer work have the biggest impact on an application if any? 
 - This will be interviewer specific. I have high regard for those who work in hospice, with the mentally ill or disabled, or with the elderly. In short, very few people want to get up close and personal with our mortality, so those that do always get a cheer from me.
+
+
+## Any tips you can share with our audience for interview day? 
+- Be yourself
+- Know what is in your file
+- Speak from the heart
+- Be passionate about what you love
