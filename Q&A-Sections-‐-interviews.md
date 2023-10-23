@@ -29,3 +29,9 @@
 - Know what is in your file
 - Speak from the heart
 - Be passionate about what you love
+
+## What advice would you give applicants as they draft their personal statement – are there any tried-and-true strategies that work or any common pitfalls that they can avoid?
+- Have multiple eyeballs vet your writing
+- Make sure to explain who you are
+- Make sure to explain “Why Medicine?”
+- Do NOT use the Personal Statement to write an essay on the state of medicine in the United States
