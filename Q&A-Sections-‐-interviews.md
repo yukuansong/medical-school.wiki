@@ -43,3 +43,8 @@
 
 ## Do you have any final advice for students interested in pursuing medical school?
 - Know what you’re getting into.
+
+## Does the secondary essay really matter?
+- Every piece of your application “matters” and which piece matters most often depends on the outlook and personal preference of the person reading your application. That said, most screeners read applications in a preferred order and rarely review the secondary essay before the primary application. Therefore, if your primary application, transcripts, and letters of reference either individually or together convince a reviewer that you should be invited for an interview, the secondary essay may not be that important. But, on the other hand, if your primary application is poorly written or does not convince the reader that he or she wants to meet you, then he may read the secondary essay with a more critical eye, looking for more evidence that you are worthy of an interview.  
+
+
