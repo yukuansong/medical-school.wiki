@@ -47,4 +47,16 @@
 ## Does the secondary essay really matter?
 - Every piece of your application “matters” and which piece matters most often depends on the outlook and personal preference of the person reading your application. That said, most screeners read applications in a preferred order and rarely review the secondary essay before the primary application. Therefore, if your primary application, transcripts, and letters of reference either individually or together convince a reviewer that you should be invited for an interview, the secondary essay may not be that important. But, on the other hand, if your primary application is poorly written or does not convince the reader that he or she wants to meet you, then he may read the secondary essay with a more critical eye, looking for more evidence that you are worthy of an interview.  
 
+## I feel like I am asked the same questions over and over again. Can I recycle some of my secondary essays?
 
+- A: Many secondary essay prompts have repeating themes, and yes, you may recycle essays, but do so carefully. One major pitfall I often observe, especially as applicants get burned out with essay writing, is that they recycle an essay that doesn’t address the prompt. It looks really bad if you can’t follow simple directions by answering what is being asked. You must therefore always ask yourself, “Does my response answer the question or provide the information requested?”
+
+- “Why our medical school?” prompts should be written individually for each medical school and must never be recycled. Every year, medical school admissions officers read essays that state a student really, really, really wants to attend a medical school other than their own because the applicant hastily copied and pasted a secondary essay response written for another medical school.
+
+## Q: Why are there so many different prompts?
+
+- A: Medical schools usually compose specific essay prompts for two reasons: 1) They are seeking some information that they find most applicants do not cover or address in the primary application. 2) The medical school has a focused mission and therefore wants to seek out information to assess your “fit” for their medical school.
+
+## Q: Can I repeat information in my secondary essays that I already covered in my primary application?
+
+- A: Of course! The only caveat to this is if the medical school specifically states that no material that is already covered in your primary application be repeated in a secondary essay. In fact, I find that when applicants compose comprehensive primary applications, they are often forced to repeat some of this content in secondary essays.  Since medical schools often create secondary essay prompts to address deficiencies they observe in applications, having already covered the material implies your application wasn’t deficient.
