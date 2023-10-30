@@ -11,3 +11,6 @@
 - Don't ask the same question (privately) to multiple staff members in the same booth. Often, they'll be communicating or in the room with other representatives and will know you've also asked the others, too.   
 - Don't address representatives by their first name. Use the appropriate salutation (Dr., Mr., or Ms., etc.,) and their last name.
 - Don't forget to thank the person you're chatting with for their time.
+
+## 
+- [How to explain your research experience when applying the medical school?](https://www.usnews.com/education/blogs/medical-school-admissions-doctor/articles/how-to-explain-research-experience-when-applying-to-medical-school).     
