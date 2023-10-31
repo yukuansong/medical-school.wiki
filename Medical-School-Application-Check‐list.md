@@ -1,0 +1,2 @@
+* To take MCAT during the summer between Sophomore and Junior year
+* Make sure to pre-write your essays using prompts from previous years. Otherwise, you might feel overwhelmed when you get flooded with so many applications at once.
