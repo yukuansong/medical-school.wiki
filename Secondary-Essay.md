@@ -7,10 +7,8 @@ Remember to show and not tell. Illustrate your personality traits with proof fro
 This question is a chance to prove to admissions committees that you know their program inside and out. You’re excited not only because you know the program has so much to offer you but because you have so much to offer the program as well. If you give a surface-level answer or regurgitate the program’s mission statement, adcoms won’t take you seriously.\
 Do ample research. Dig deeper than the school’s website. Check message boards and reach out to current students. Get to know everything you can about the program.
 
-- The mission of our school is X. How would you help us fulfill this mission?
-
-Dig deeper. Why specifically do your values align with theirs? Why do you identify with them? Has standing by these values cost you relationships or opportunities? What paths have they inspired you to take? How do you plan on continuing to hold true to these values?
-
+- The mission of our school is X. How would you help us fulfill this mission?\
+Dig deeper. Why specifically do your values align with theirs? Why do you identify with them? Has standing by these values cost you relationships or opportunities? What paths have they inspired you to take? How do you plan on continuing to hold true to these values?\
 Saying you share the same values and want to uphold them is not enough—prove it. Choose a moment from your past that shows how you have actually lived the mission statement and values of the school.
 
 - Where do you see your medical career X years from now?
