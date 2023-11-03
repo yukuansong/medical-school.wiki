@@ -1,7 +1,6 @@
 ## [11 Common Medical School Secondary Questions and Answers:](https://medschoolinsiders.com/pre-med/secondary-questions-and-how-to-answer/) 
 - Describe yourself...
-
-How you choose to answer this question speaks volumes about your values, and adcoms want to ensure they’re selecting the applicant whose values most align with those of the program. Keep in mind that adcoms aren’t simply looking for the best candidate; they’re looking for the candidate who is the best fit for their specific program.    
+  How you choose to answer this question speaks volumes about your values, and adcoms want to ensure they’re selecting the applicant whose values most align with those of the program. Keep in mind that adcoms aren’t simply looking for the best candidate; they’re looking for the candidate who is the best fit for their specific program.    
 Remember to show and not tell. Illustrate your personality traits with proof from your past. How have you exemplified the skills you’re most proud of? Do you have a hobby that’s central to your personality or one you feel has prepared you for the rigors of medical school? What experience from your past shows you at your very best?    
 
 - Why did you choose to apply to our program? / Why are you a great fit for our school?  
