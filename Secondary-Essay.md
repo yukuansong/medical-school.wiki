@@ -5,7 +5,6 @@ Remember to show and not tell. Illustrate your personality traits with proof fro
 
 - Why did you choose to apply to our program? / Why are you a great fit for our school?  
 This question is a chance to prove to admissions committees that you know their program inside and out. You’re excited not only because you know the program has so much to offer you but because you have so much to offer the program as well. If you give a surface-level answer or regurgitate the program’s mission statement, adcoms won’t take you seriously.
-
 &nbsp;Do ample research. Dig deeper than the school’s website. Check message boards and reach out to current students. Get to know everything you can about the program.
 
 - The mission of our school is X. How would you help us fulfill this mission?
