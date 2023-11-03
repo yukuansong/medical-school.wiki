@@ -1,7 +1,9 @@
 ## [11 Common Medical School Secondary Questions and Answers:](https://medschoolinsiders.com/pre-med/secondary-questions-and-how-to-answer/) 
 - Describe yourself...
+
 How you choose to answer this question speaks volumes about your values, and adcoms want to ensure they’re selecting the applicant whose values most align with those of the program. Keep in mind that adcoms aren’t simply looking for the best candidate; they’re looking for the candidate who is the best fit for their specific program.    
 Remember to show and not tell. Illustrate your personality traits with proof from your past. How have you exemplified the skills you’re most proud of? Do you have a hobby that’s central to your personality or one you feel has prepared you for the rigors of medical school? What experience from your past shows you at your very best?    
+
 - Why did you choose to apply to our program? / Why are you a great fit for our school?  
 This question is a chance to prove to admissions committees that you know their program inside and out. You’re excited not only because you know the program has so much to offer you but because you have so much to offer the program as well. If you give a surface-level answer or regurgitate the program’s mission statement, adcoms won’t take you seriously.
 
@@ -42,6 +44,7 @@ When answering this question, it’s vital to understand diversity comes in many
 Anyone can contribute diversity to the campus. Get personal. Don’t hold back or give a surface-level answer. What is unique about your upbringing or your personality? What’s always made you feel different? How can you use this to add diversity to the college community?
 
 - If you took time off after undergrad, what have you achieved in this time?
+
 A question like this might be expressly asking about a possible [gap year](https://medschoolinsiders.com/pre-med/should-i-take-a-gap-year/), or it may be referring to what you did with your months between undergrad and the beginning of medical school.
 
 - Is there anything else you would like us to know?
