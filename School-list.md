@@ -8,6 +8,12 @@
 - 150, 5894, 
 - half of them are out-of-state
 
+## Carle Illinois College of Medicine, Urbana, IL
+- Median 515, 3.81
+- 59, 2923
+- In-state and out-of-state applicants are given equal consideration (47 of 59 are out-of-state)
+
+
 
 # 5 in Reach: MCAT < 2, GPA < 0.1
 # 5-10 in In-Range: MCAT+-2, GPA+-0.1
