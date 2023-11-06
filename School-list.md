@@ -34,7 +34,7 @@ A good doctor must be compassionate and understanding, as well as a good scienti
 - Median, 513, 3.72
 - 74, 7630
 
-## ****University of Virginia School of Medicine
+## University of Virginia School of Medicine
 
 - Median 520, 3.94
 - 150, 5894, (half of them are out-of-state)
