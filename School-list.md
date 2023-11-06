@@ -1,3 +1,14 @@
+## Eastern Virginia Medical School
+- Median, 513, 3.72
+- 151, 7628
+- 49% are from out-of-state
+
+## University of Virginia School of Medicine
+- Median 520, 3.94
+- 150, 5894, 
+- half of them are out-of-state
+
+
 # 5 in Reach: MCAT < 2, GPA < 0.1
 # 5-10 in In-Range: MCAT+-2, GPA+-0.1
 # 5 in Safety: MCAT > 2, GPA > 0.1
@@ -29,15 +40,6 @@ A good doctor must be compassionate and understanding, as well as a good scienti
 ## Robert Larner, M.D., College of Medicine at the University of Vermont
 - Median 513, 3.76
 - 94, 8680
-
-## Eastern Virginia Medical School
-- Median, 513, 3.72
-- 74, 7630
-
-## University of Virginia School of Medicine
-
-- Median 520, 3.94
-- 150, 5894, (half of them are out-of-state)
 
 ## West Virginia University School of Medicine
 - Median, 511, 383
