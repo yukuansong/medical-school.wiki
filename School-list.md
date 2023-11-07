@@ -12,6 +12,7 @@
 - Median 515, 3.81
 - 59, 2923
 - In-state and out-of-state applicants are given equal consideration (47 of 59 are out-of-state)
+- No Interview, admission offers are given from the pool of submissions of the second-round application
 
 
 
